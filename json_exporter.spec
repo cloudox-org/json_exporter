@@ -4,7 +4,7 @@
 
 Name: json_exporter
 Version: 0.8.0
-Release: 2%{?dist}
+Release: 3%{?dist}
 Summary: Prometheus exporter for remote JSON data scraped by JSONPath
 License: ASL 2.0
 URL:     https://github.com/prometheus-community/json_exporter
@@ -57,6 +57,8 @@ exit 0
 %config(noreplace) %{_sysconfdir}/prometheus/%{name}.yaml
 
 %changelog
+* Sat Nov 28 2026 Ivan Garcia <igarcia@cloudox.org> - 0.8.0-3
+- Sign RPMs with the packages@cloudox.org GPG key (CADB06584F4D48AB)
 * Sat Nov 28 2026 Ivan Garcia <igarcia@cloudox.org> - 0.8.0-2
 - Publish RPMs as GitHub release assets instead of copying them over SSH
 - Fix spec summary and normalize changelog headers
